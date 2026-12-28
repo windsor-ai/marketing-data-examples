@@ -1,0 +1,7 @@
+date,platform,account_id,campaign_id,campaign,spend,purchases,purchase_value,currency
+2026-12-07,Google Ads,G01,101,Brand,120,4,480,USD
+2026-12-07,Google Ads,G02,102,Search,90,3,300,USD
+2026-12-07,Meta Ads,M01,201,Prospecting,100,2,300,USD
+2026-12-08,Google Ads,G01,101,Brand,80,2,240,USD
+2026-12-08,Google Ads,G02,102,Search,60,0,0,USD
+2026-12-08,Meta Ads,M01,201,Prospecting,200,4,600,USD

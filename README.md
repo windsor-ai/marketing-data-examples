@@ -43,3 +43,8 @@ For a direct setup use the [Windsor.ai Looker Studio connector](https://windsor.
 | currency | Check account currency | Check account currency |
 
 Confirm the attribution window and event definition in each native export. Two platforms can claim the same order. Keep purchase counts separate. Compare each account and day with its native report, including any filters, before sharing. Only synthetic files belong in this repository. Keep authenticated connector URLs, access tokens and client exports private.
+
+## More reporting examples
+
+- [Build a multi-client report in BigQuery](bigquery/multi-client/README.md). Map accounts to clients and verify spend with a self-contained SQL example.
+- [Check client access in an MCP reporting tool](mcp/README.md). Use two test users to verify client isolation, read-only access and revocation.
